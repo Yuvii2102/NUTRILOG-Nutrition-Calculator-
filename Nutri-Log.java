@@ -1,4 +1,4 @@
-import java.util.*; import statement 
+import java.util.*;
 
 class Food 
 {
